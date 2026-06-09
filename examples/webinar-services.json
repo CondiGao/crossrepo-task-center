@@ -1,0 +1,38 @@
+{
+  "_comment": "Example: a real-world full-stack webinar SaaS system",
+  "services": [
+    {
+      "name": "webinar-service",
+      "repo_path": "~/Documents/code/origin-webinar-service",
+      "display_name": "Webinar Backend",
+      "description": "Java Spring Boot API server",
+      "runtime": {
+        "type": "java",
+        "build": "mvn compile -q",
+        "version_check": "java -version 2>&1 | head -1"
+      }
+    },
+    {
+      "name": "webinar-admin",
+      "repo_path": "~/Documents/code/origin-webinar-admin",
+      "display_name": "Admin Dashboard",
+      "description": "Vue 3 + Ant Design Vue management UI",
+      "runtime": {
+        "type": "node",
+        "build": "npm run build:test",
+        "version_check": "node -v"
+      }
+    },
+    {
+      "name": "webinar-h5",
+      "repo_path": "~/Documents/code/origin-webinar-h5",
+      "display_name": "H5 WeChat Frontend",
+      "description": "Vue 3 + Vant 4 mobile H5 for WeChat",
+      "runtime": {
+        "type": "node",
+        "build": "npm run build",
+        "version_check": "node -v"
+      }
+    }
+  ]
+}

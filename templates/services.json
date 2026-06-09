@@ -1,0 +1,37 @@
+{
+  "services": [
+    {
+      "name": "backend",
+      "repo_path": "/path/to/backend-repo",
+      "display_name": "Backend API",
+      "description": "Spring Boot backend service",
+      "runtime": {
+        "type": "java",
+        "build": "mvn compile -q",
+        "version_check": "java -version 2>&1 | head -1"
+      }
+    },
+    {
+      "name": "admin-frontend",
+      "repo_path": "/path/to/admin-frontend-repo",
+      "display_name": "Admin Dashboard",
+      "description": "Vue 3 management dashboard",
+      "runtime": {
+        "type": "node",
+        "build": "npm run build",
+        "version_check": "node -v"
+      }
+    },
+    {
+      "name": "h5-frontend",
+      "repo_path": "/path/to/h5-frontend-repo",
+      "display_name": "H5 Mobile",
+      "description": "Mobile H5 frontend",
+      "runtime": {
+        "type": "node",
+        "build": "npm run build",
+        "version_check": "node -v"
+      }
+    }
+  ]
+}

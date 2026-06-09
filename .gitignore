@@ -1,0 +1,12 @@
+queue/*
+pending/*
+results/*
+blocked/*
+logs/*
+!queue/.gitkeep
+!pending/.gitkeep
+!results/.gitkeep
+!blocked/.gitkeep
+!logs/.gitkeep
+context/~$*
+.DS_Store

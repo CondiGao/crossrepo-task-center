@@ -1,0 +1,11 @@
+{
+  "task_id": "task-YYYYMMDD-HHMMSS-SERVICE",
+  "service": "service-name",
+  "title": "Task title (one line)",
+  "description": "Detailed description with execution boundaries, what NOT to do, reference modules, injection points.",
+  "priority": "normal",
+  "dependencies": [],
+  "context_files": ["context/coding-conventions.md"],
+  "created_at": "YYYY-MM-DDTHH:mm:ss",
+  "status": "pending"
+}
